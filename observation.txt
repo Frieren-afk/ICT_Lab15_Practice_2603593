@@ -1,0 +1,5 @@
+Before git add, mypage.html appeared as an untracked file, meaning Git was not yet tracking it.
+
+After git add, mypage.html appeared under changes to be committed, meaning it was added to the staging area.
+
+The staging area is used to select and prepare files before saving them in a Git commit.
